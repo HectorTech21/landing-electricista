@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ElectroFix Electricistas 24h - Servicio urgente de electricistas en Madrid. Atención inmediata, técnicos certificados y presupuesto gratis. ¡Llámanos ahora!">
+    <meta name="keywords" content="electricista urgente, electricista 24h, reparación eléctrica, Madrid, ElectroFix, averías eléctricas, instalaciones eléctricas, electricista de emergencia">
+    <meta name="author" content="ElectroFix Electricistas 24h">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="ElectroFix Electricistas 24h - Urgencias Eléctricas en Madrid">
+    <meta property="og:description" content="Solucionamos averías eléctricas de inmediato. Servicio 24h, técnicos certificados y presupuesto gratis.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <title>ElectroFix Electricistas 24h | Servicio Urgente en Madrid</title>
+
+    <!-- Google Fonts: Inter para cuerpo, Montserrat para headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/index.css">
+
+    <!-- Schema.org LocalBusiness para SEO local -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "ElectroFix Electricistas 24h",
+            "description": "Servicio urgente de electricistas en Madrid. Atención inmediata 24 horas.",
+            "telephone": "+34600000000",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Madrid",
+                "addressRegion": "Madrid",
+                "addressCountry": "ES"
+            },
+            "openingHours": "Mo-Su 00:00-23:59",
+            "priceRange": "€€",
+            "areaServed": ["Madrid", "Alcobendas", "Pozuelo", "Leganés", "Getafe"],
+            "image": "./img/electricista-hero.webp"
+        }
+    </script>
+</head>
+<body>
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="/" class="logo" aria-label="ElectroFix Electricistas 24h - Ir al inicio">
+                <svg class="logo-icon" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                    <path d="M18 2L4 20h8l-2 14 16-16h-8l4-14L18 2z" fill="#FFB800" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+                <span class="logo-text">Electro<span class="logo-highlight">Fix</span></span>
+                <span class="logo-badge">24h</span>
+            </a>
+
+            <div class="header-contact">
+                <a href="tel:+34600000000" class="header-phone" aria-label="Llamar al +34 600 000 000">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>+34 600 000 000</span>
+                </a>
+                <a href="tel:+34600000000" class="btn btn-primary btn-header pulse-animation" aria-label="Llamar ahora al +34 600 000 000">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Llamar ahora
+                </a>
+            </div>
+
+            <!-- Hamburguesa para móvil (menú simplificado de anclaje) -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Menú de navegación móvil -->
+        <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+            <ul>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#zonas">Zonas</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="tel:+34600000000" class="mobile-nav-cta">📞 Llamar ahora</a></li>
+                <li><a href="https://wa.me/34600000000?text=Hola%20ElectroFix%2C%20necesito%20un%20electricista%20urgente." class="mobile-nav-cta mobile-nav-whatsapp">💬 WhatsApp</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+        <!-- ====== HERO SECTION ====== -->
+        <section class="hero" id="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-badge reveal">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    Servicio de Urgencia 24 Horas
+                </div>
+
+                <h1 class="hero-title reveal">Electricista urgente 24h en Madrid</h1>
+
+                <p class="hero-subtitle reveal">
+                    Solucionamos averías eléctricas de inmediato.<br class="hero-br"> Llámanos ahora y un técnico estará en tu domicilio en menos de 30 minutos.
+                </p>
+
+                <div class="hero-cta reveal">
+                    <a href="tel:+34600000000" class="btn btn-primary btn-lg pulse-animation">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Llamar ahora
+                    </a>
+
+                    <a href="https://wa.me/34600000000?text=Hola%20ElectroFix%2C%20necesito%20un%20electricista%20urgente." class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        WhatsApp
+                    </a>
+                </div>
+
+                <!-- Indicadores de confianza -->
+                <div class="trust-indicators reveal">
+                    <div class="trust-item">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10" stroke="#FFB800" stroke-width="2"/>
+                            <path d="M12 6v6l4 2" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Servicio 24h</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Atención inmediata</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#FFB800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Técnicos certificados</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="3" stroke="#FFB800" stroke-width="2"/>
+                            <path d="M9 12h6M12 9v6" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Presupuesto gratis</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== SERVICIOS ====== -->
+        <section class="services section" id="servicios">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Nuestros Servicios</span>
+                    <h2 class="section-title">Soluciones eléctricas para cada necesidad</h2>
+                    <p class="section-subtitle">Desde una simple reparación hasta una instalación completa. Resolvemos cualquier problema eléctrico con rapidez y profesionalidad.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Instalaciones eléctricas</h3>
+                        <p class="service-description">Instalaciones nuevas, reformas y actualizaciones de sistemas eléctricos en viviendas y locales comerciales.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M12 8v4l3 2" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M9 2h6M12 2v2" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Reparación de averías</h3>
+                        <p class="service-description">Diagnóstico y reparación rápida de cualquier avería eléctrica. Localizamos y solucionamos el problema en tiempo récord.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="12" cy="12" r="3" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M5.64 5.64l2.83 2.83M15.54 15.54l2.83 2.83M5.64 18.36l2.83-2.83M15.54 8.46l2.83-2.83" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Cortocircuitos</h3>
+                        <p class="service-description">Solucionamos cortocircuitos y sobrecargas eléctricas de forma segura, protegiendo tu instalación y electrodomésticos.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="3" width="18" height="18" rx="2" stroke="#FFB800" stroke-width="2"/>
+                                <rect x="7" y="7" width="10" height="6" rx="1" stroke="#FFB800" stroke-width="1.5"/>
+                                <path d="M12 13v4M10 17h4" stroke="#FFB800" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Cuadros eléctricos</h3>
+                        <p class="service-description">Instalación, renovación y ampliación de cuadros eléctricos y disyuntores para máxima seguridad.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7z" stroke="#FFB800" stroke-width="2"/>
+                                <circle cx="12" cy="9" r="3" stroke="#FFB800" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Iluminación</h3>
+                        <p class="service-description">Diseño e instalación de sistemas de iluminación LED, interior y exterior, para hogares y negocios.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" stroke="#FFB800" stroke-width="2"/>
+                                <rect x="9" y="3" width="6" height="4" rx="1" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M9 14l2 2 4-4" stroke="#FFB800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Certificados eléctricos</h3>
+                        <p class="service-description">Emitimos certificados de instalación eléctrica y boletines oficiales conforme a la normativa.</p>
+                    </article>
+                </div>
+
+                <div class="services-cta reveal">
+                    <a href="tel:+34600000000" class="btn btn-primary btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Solicitar presupuesto gratis
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== BENEFICIOS ====== -->
+        <section class="benefits section section-dark" id="beneficios">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag section-tag-light">Por qué elegirnos</span>
+                    <h2 class="section-title text-white">Comprometidos con tu seguridad y tranquilidad</h2>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M12 6v6l4 2" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Atención rápida</h3>
+                        <p class="benefit-description">Llegamos a tu domicilio en menos de 30 minutos. Entendemos que una avería eléctrica no puede esperar.</p>
+                    </div>
+
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="9" cy="7" r="4" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M17 11l2 2 4-4" stroke="#FFB800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Técnicos cualificados</h3>
+                        <p class="benefit-description">Profesionales certificados con amplia experiencia en todo tipo de reparaciones e instalaciones eléctricas.</p>
+                    </div>
+
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M9 9h.01M15 9h.01" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 2a10 10 0 100 20 10 10 0 000-20z" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="#FFB800" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Servicio 24 horas</h3>
+                        <p class="benefit-description">Disponibles 365 días al año, incluyendo fines de semana y festivos. Tu urgencia es nuestra prioridad.</p>
+                    </div>
+
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="3" width="18" height="18" rx="2" stroke="#FFB800" stroke-width="2"/>
+                                <path d="M8 8h.01M8 12h.01M8 16h.01M12 8h4M12 12h4M12 16h4" stroke="#FFB800" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Precios transparentes</h3>
+                        <p class="benefit-description">Presupuesto previo sin compromiso. Sin sorpresas ni costes ocultos. Pagas solo por lo que necesitas.</p>
+                    </div>
+                </div>
+
+                <div class="benefits-cta reveal">
+                    <a href="tel:+34600000000" class="btn btn-primary btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        ¡Llámanos ya!
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== ZONAS DE TRABAJO ====== -->
+        <section class="areas section" id="zonas">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Cobertura</span>
+                    <h2 class="section-title">Zonas de trabajo</h2>
+                    <p class="section-subtitle">Trabajamos en Madrid y alrededores. Si tu zona no aparece, llámanos y te confirmamos disponibilidad inmediata.</p>
+                </div>
+
+                <div class="areas-grid reveal">
+                    <span class="area-tag">Madrid Capital</span>
+                    <span class="area-tag">Alcobendas</span>
+                    <span class="area-tag">Pozuelo de Alarcón</span>
+                    <span class="area-tag">Leganés</span>
+                    <span class="area-tag">Getafe</span>
+                    <span class="area-tag">Móstoles</span>
+                    <span class="area-tag">Alcorcón</span>
+                    <span class="area-tag">Fuenlabrada</span>
+                    <span class="area-tag">Las Rozas</span>
+                    <span class="area-tag">Majadahonda</span>
+                    <span class="area-tag">San Sebastián de los Reyes</span>
+                    <span class="area-tag">Torrejón de Ardoz</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== RESEÑAS ====== -->
+        <section class="reviews section section-dark" id="resenas">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag section-tag-light">Opiniones</span>
+                    <h2 class="section-title text-white">Lo que dicen nuestros clientes</h2>
+                </div>
+
+                <div class="reviews-grid" id="reviewsGrid">
+                    <!-- Las reseñas se renderizan dinámicamente desde index.js -->
+                </div>
+
+                <div class="reviews-average reveal">
+                    <div class="average-stars" aria-hidden="true">★★★★★</div>
+                    <p class="average-text">Valoración media: <strong>4,9 sobre 5</strong> basado en más de 200 opiniones</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== FAQ ====== -->
+        <section class="faq section" id="faq">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">FAQ</span>
+                    <h2 class="section-title">Preguntas frecuentes</h2>
+                    <p class="section-subtitle">Resolvemos tus dudas más comunes</p>
+                </div>
+
+                <div class="faq-list" id="faqList">
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Atienden urgencias eléctricas de madrugada?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M6 9l6 6 6-6" stroke="#FFB800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer" aria-hidden="true">
+                            <p>Sí, ofrecemos servicio de urgencias eléctricas las 24 horas del día, los 365 días del año. No importa la hora que sea, siempre tendrás un técnico disponible para ayudarte. Las urgencias nocturnas pueden tener un pequeño suplemento que siempre te comunicaremos antes de realizar el servicio.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Cuánto cuesta una reparación eléctrica?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M6 9l6 6 6-6" stroke="#FFB800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer" aria-hidden="true">
+                            <p>El coste depende del tipo de avería y la complejidad de la reparación. Ofrecemos presupuesto previo sin compromiso tras evaluar la situación. Nuestros precios son transparentes: conocerás el coste exacto antes de que empecemos a trabajar. La visita y el diagnóstico inicial tienen un coste desde 30€ que se descuenta si aceptas el presupuesto.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Trabajan fines de semana y festivos?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M6 9l6 6 6-6" stroke="#FFB800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer" aria-hidden="true">
+                            <p>Sí, trabajamos todos los días del año, incluidos sábados, domingos y festivos nacionales y locales. Sabemos que las averías no entienden de calendarios, por eso mantenemos nuestro servicio activo siempre.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Ofrecen garantía en sus reparaciones?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M6 9l6 6 6-6" stroke="#FFB800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer" aria-hidden="true">
+                            <p>Por supuesto. Todas nuestras reparaciones e instalaciones cuentan con garantía por escrito. La duración varía según el tipo de trabajo, pero como mínimo ofrecemos 6 meses de garantía en reparaciones y 2 años en instalaciones nuevas. Si algo no queda perfecto, volvemos sin coste adicional.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>¿Cuánto tardan en llegar a mi domicilio?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M6 9l6 6 6-6" stroke="#FFB800" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="faq-answer" aria-hidden="true">
+                            <p>Nuestro tiempo medio de respuesta es de 30 minutos en Madrid capital. Para zonas del área metropolitana, el tiempo puede variar entre 30 y 60 minutos según la ubicación exacta y el tráfico. En cualquier caso, te confirmaremos el tiempo estimado al contactarnos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== CTA FINAL ====== -->
+        <section class="cta-final" id="cta-final">
+            <div class="container cta-final-container reveal">
+                <span class="cta-urgent-badge">⚡ Urgencia 24h</span>
+                <h2 class="cta-final-title">¿Tienes un problema eléctrico?</h2>
+                <p class="cta-final-subtitle">No esperes más. Un técnico especializado puede estar en tu casa ahora mismo.</p>
+
+                <div class="cta-final-buttons">
+                    <a href="tel:+34600000000" class="btn btn-primary btn-xl pulse-animation">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Llamar ahora
+                    </a>
+
+                    <a href="https://wa.me/34600000000?text=Hola%20ElectroFix%2C%20necesito%20un%20electricista%20urgente." class="btn btn-whatsapp btn-xl" target="_blank" rel="noopener noreferrer">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        WhatsApp
+                    </a>
+                </div>
+
+                <p class="cta-disclaimer">📞 Atención inmediata · Presupuesto gratis sin compromiso</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer" id="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                        <path d="M18 2L4 20h8l-2 14 16-16h-8l4-14L18 2z" fill="#FFB800" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="footer-logo-text">Electro<span class="logo-highlight">Fix</span> <span class="logo-badge">24h</span></span>
+                </div>
+                <p class="footer-description">Servicio profesional de electricistas 24 horas en Madrid y alrededores. Urgencias, reparaciones e instalaciones eléctricas con la máxima garantía.</p>
+
+                <div class="footer-contact-info">
+                    <a href="tel:+34600000000" class="footer-contact-link">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        +34 600 000 000
+                    </a>
+                    <a href="mailto:info@electrofix24h.es" class="footer-contact-link">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M22 4l-10 7L2 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        info@electrofix24h.es
+                    </a>
+                    <span class="footer-contact-link">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7z" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="9" r="3" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        Calle Ejemplo 123, 28001 Madrid
+                    </span>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-heading">Enlaces rápidos</h4>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#resenas">Reseñas</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="tel:+34600000000">Llamar ahora</a></li>
+                    <li><a href="https://wa.me/34600000000?text=Hola%20ElectroFix%2C%20necesito%20un%20electricista%20urgente." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-schedule">
+                <h4 class="footer-heading">Horario</h4>
+                <ul>
+                    <li><strong>Lunes a Viernes:</strong> 24 horas</li>
+                    <li><strong>Sábados y Domingos:</strong> 24 horas</li>
+                    <li><strong>Festivos:</strong> 24 horas</li>
+                </ul>
+                <p class="footer-urgent">⚡ Servicio de urgencia permanente</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> ElectroFix Electricistas 24h. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÓN WHATSAPP FLOTANTE ==================== -->
+    <a href="https://wa.me/34600000000?text=Hola%20ElectroFix%2C%20necesito%20un%20electricista%20urgente." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp"
+       title="Chatea con nosotros por WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span class="whatsapp-float-text">¿Urgencia? Chatea ahora</span>
+    </a>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="./js/global.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
